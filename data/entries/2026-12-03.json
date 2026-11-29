@@ -1,5 +1,14 @@
 {
-  "homework": [],
+  "homework": [
+    {
+      "id": "zbrh4zf",
+      "text": "L9 練習單"
+    },
+    {
+      "id": "43dont6",
+      "text": "數習 P86-87"
+    }
+  ],
   "announcements": [],
   "sentences": [
     {
@@ -7,5 +16,5 @@
       "text": "每一次勇敢的嘗試，都是送給自己最棒的禮物。"
     }
   ],
-  "updatedAt": "2026-11-10T11:49:17.862Z"
+  "updatedAt": "2026-11-29T23:17:07.635Z"
 }
