@@ -1,11 +1,17 @@
 {
   "homework": [],
-  "announcements": [],
+  "announcements": [
+    {
+      "id": "oo7tvjl",
+      "text": "0800 梓玲測驗 4樓自然(二)帶橡皮擦、鉛筆、計算紙",
+      "link": ""
+    }
+  ],
   "sentences": [
     {
       "id": "13i0m4y",
       "text": "今日事今日畢，按時完成功課才能玩得輕鬆自在。"
     }
   ],
-  "updatedAt": "2026-11-10T11:50:07.877Z"
+  "updatedAt": "2026-11-30T07:58:28.062Z"
 }
