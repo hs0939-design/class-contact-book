@@ -1,5 +1,14 @@
 {
-  "homework": [],
+  "homework": [
+    {
+      "id": "t1jva8o",
+      "text": "乙本P55-59"
+    },
+    {
+      "id": "uwourq1",
+      "text": "數習P92-93"
+    }
+  ],
   "announcements": [
     {
       "id": "woemle0",
@@ -18,5 +27,5 @@
       "text": "小鳥在翠綠的枝頭歡唱，喚醒了沉睡中的美麗早晨。"
     }
   ],
-  "updatedAt": "2026-11-30T07:59:23.157Z"
+  "updatedAt": "2026-12-03T23:16:36.423Z"
 }
