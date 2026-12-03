@@ -1,5 +1,18 @@
 {
-  "homework": [],
+  "homework": [
+    {
+      "id": "2s65mr3",
+      "text": "國習 L10"
+    },
+    {
+      "id": "idaqequ",
+      "text": "數習 P96-97"
+    },
+    {
+      "id": "dkhn7mi",
+      "text": "考L10語詞"
+    }
+  ],
   "announcements": [],
   "sentences": [
     {
@@ -7,5 +20,5 @@
       "text": "保持一顆好奇心，身邊微小的事物也能帶來大大的啟發。"
     }
   ],
-  "updatedAt": "2026-11-30T07:57:08.786Z"
+  "updatedAt": "2026-12-03T23:18:50.094Z"
 }
