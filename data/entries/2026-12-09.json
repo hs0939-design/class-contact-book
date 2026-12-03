@@ -1,5 +1,14 @@
 {
-  "homework": [],
+  "homework": [
+    {
+      "id": "ew565hj",
+      "text": "L10語詞 x2"
+    },
+    {
+      "id": "yjbxh8s",
+      "text": "數習 P94-95"
+    }
+  ],
   "announcements": [],
   "sentences": [
     {
@@ -7,5 +16,5 @@
       "text": "夜空中的星星一閃一閃，像無數顆眨著眼睛的小精靈。"
     }
   ],
-  "updatedAt": "2026-11-10T11:50:40.621Z"
+  "updatedAt": "2026-12-03T23:17:34.328Z"
 }
