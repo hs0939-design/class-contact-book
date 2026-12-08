@@ -13,12 +13,18 @@
       "text": "考L10語詞"
     }
   ],
-  "announcements": [],
+  "announcements": [
+    {
+      "id": "3olefzb",
+      "text": "08:00 田徑隊徵選",
+      "link": ""
+    }
+  ],
   "sentences": [
     {
       "id": "5338h06",
       "text": "保持一顆好奇心，身邊微小的事物也能帶來大大的啟發。"
     }
   ],
-  "updatedAt": "2026-12-03T23:18:50.094Z"
+  "updatedAt": "2026-12-08T07:17:21.797Z"
 }
