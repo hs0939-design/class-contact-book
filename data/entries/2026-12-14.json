@@ -1,5 +1,10 @@
 {
-  "homework": [],
+  "homework": [
+    {
+      "id": "yzijh4j",
+      "text": "甲本P"
+    }
+  ],
   "announcements": [],
   "sentences": [
     {
@@ -7,5 +12,5 @@
       "text": "爸爸捲起袖子，拿起鍋鏟熟練地翻炒，鍋裡的青菜滋滋作響。"
     }
   ],
-  "updatedAt": "2026-12-07T06:48:51.518Z"
+  "updatedAt": "2026-12-08T07:10:11.312Z"
 }
