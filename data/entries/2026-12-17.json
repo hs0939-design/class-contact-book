@@ -1,5 +1,22 @@
 {
-  "homework": [],
+  "homework": [
+    {
+      "id": "ovkso0r",
+      "text": "考直笛"
+    },
+    {
+      "id": "4nr241x",
+      "text": "國習 L 11"
+    },
+    {
+      "id": "t3ykwhd",
+      "text": "數習 P"
+    },
+    {
+      "id": "9ptdda9",
+      "text": "考 L11語詞"
+    }
+  ],
   "announcements": [],
   "sentences": [
     {
@@ -7,5 +24,5 @@
       "text": "廚房裡傳來鍋碗瓢盆的碰撞聲，緊接著，一股熟悉的菜香味鑽進了鼻孔。"
     }
   ],
-  "updatedAt": "2026-12-07T21:51:28.504Z"
+  "updatedAt": "2026-12-08T07:12:48.318Z"
 }
