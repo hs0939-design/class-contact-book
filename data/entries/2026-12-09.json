@@ -9,12 +9,18 @@
       "text": "數習 P94-95"
     }
   ],
-  "announcements": [],
+  "announcements": [
+    {
+      "id": "su3n67f",
+      "text": "08：00背唐詩",
+      "link": ""
+    }
+  ],
   "sentences": [
     {
       "id": "sksk8qr",
       "text": "夜空中的星星一閃一閃，像無數顆眨著眼睛的小精靈。"
     }
   ],
-  "updatedAt": "2026-12-03T23:17:42.884Z"
+  "updatedAt": "2026-12-08T23:23:49.996Z"
 }
