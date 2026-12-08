@@ -1,5 +1,10 @@
 {
-  "homework": [],
+  "homework": [
+    {
+      "id": "ugzjogi",
+      "text": "乙本 P63-65"
+    }
+  ],
   "announcements": [],
   "sentences": [
     {
@@ -7,5 +12,5 @@
       "text": "螞蟻們排著整齊的隊伍，齊心協力地扛著一塊餅乾屑，一步步往洞口移動。"
     }
   ],
-  "updatedAt": "2026-12-07T21:56:20.761Z"
+  "updatedAt": "2026-12-08T23:26:30.578Z"
 }
