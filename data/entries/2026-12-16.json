@@ -1,5 +1,10 @@
 {
-  "homework": [],
+  "homework": [
+    {
+      "id": "82flh1p",
+      "text": "L11語詞 X 2"
+    }
+  ],
   "announcements": [],
   "sentences": [
     {
@@ -7,5 +12,5 @@
       "text": "剛出爐的麵包散發著濃濃奶香，咬下一口，外皮酥脆，裡面軟綿綿的。"
     }
   ],
-  "updatedAt": "2026-12-07T21:50:56.511Z"
+  "updatedAt": "2026-12-08T07:11:01.112Z"
 }
